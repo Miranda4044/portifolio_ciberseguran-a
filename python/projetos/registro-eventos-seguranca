@@ -1,0 +1,14 @@
+evento = input('Qual o tipo de evento? (Ex: tentativa de login): ')
+usuario = input('Qual o usuário está envolvido?: ')
+ip = input('Qual o endereço ip do usuário?: ')
+relato = input('O que aconteceu?: ')
+
+print(f'\nO evento registrado foi {evento} com o usuário {usuario} no endereço de ip {ip} e o relato do ocorrido foi de {relato}.')
+
+
+evento = input('\nEvento: ')
+usuario = input('Usuário: ')
+ip = input('IP: ')
+relato = 'Relato: Acesso a uma área restrita sem permissão.'
+print(f'{relato}')
+
